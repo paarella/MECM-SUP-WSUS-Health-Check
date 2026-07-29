@@ -16,6 +16,8 @@ The script is intended to provide a quick operational view of:
 
 The script does not modify data, perform cleanup actions, decline updates, reindex databases, or change Configuration Manager settings.
 
+This script was generated with the assistance of AI and was reviewed and verified by Pablo A.
+
 ---
 
 ## Assessment Areas
